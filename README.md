@@ -1,4 +1,4 @@
-# mg
+# protobufe
 
 > **UPDATE on 2020-03-06**: **LBFGS++** now includes a new L-BFGS-B solver for
 > box-constrained optimization problems. Check the example below for its usage.
